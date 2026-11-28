@@ -1,233 +1,93 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DMN Fusion - Professional Drone Solutions</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#09121d">
+  <title>DMN Fusion | Applied AI for business</title>
+  <meta name="description" content="Business AI and automation with Microsoft 365 Copilot, Copilot Studio, Azure and frontier models such as Claude. Govern data access, human approvals and AI use.">
+  <meta property="og:title" content="DMN Fusion | Applied AI for business">
+  <meta property="og:description" content="Microsoft Copilot, governed automation and frontier models for the way your business works.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dmnfusion.com/">
+  <link rel="canonical" href="https://dmnfusion.com/">
+  <link rel="icon" href="NewLogoIcon.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="fusion-field.webp" as="image" type="image/webp">
+  <script src="script.js" defer></script>
 </head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <img src="NewLogoIcon.png" alt="DMN Fusion Logo" width="32" height="32" style="vertical-align:middle;">
-                <span>DMN Fusion</span>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#products" class="nav-link">Products</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#engineering" class="nav-link">Engineering</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="contact.html" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#home" aria-label="DMN Fusion home"><img src="NewLogoIcon.png" alt="" width="38" height="38"><span>DMN <em>Fusion</em></span></a>
+      <nav aria-label="Main"><a class="nav-section" href="#capabilities">Capabilities</a><a class="nav-section" href="#governance">Governance</a><a class="nav-section" href="#approach">Approach</a><a class="nav-contact" href="contact.html">Get in touch</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="keyline"></span> Business AI &amp; automation</p>
+          <h1 id="hero-heading">Put AI<br><em>to work.</em></h1>
+          <p class="hero-intro">We help teams adopt Microsoft Copilot and automate everyday work. We build on Azure and bring in frontier models like Claude when they fit, with clear controls on data and decisions.</p>
+          <div class="hero-actions"><a class="button mint" href="#capabilities">Explore capabilities</a><a class="text-link" href="contact.html">Discuss a project</a></div>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Professional Drone Solutions</h1>
-            <p>Cutting-edge aerial technology for surveying, photography, inspection, and more. Experience the future of flight with DMN Fusion.</p>
-            <div class="hero-buttons">
-                <a href="#products" class="btn btn-primary">Our Products</a>
-                <a href="contact.html" class="btn btn-secondary">Get Quote</a>
-            </div>
-        </div>
+        <div class="hero-art" aria-hidden="true"><div class="field-grid"></div><img width="1360" height="1080" src="fusion-field.webp" alt="" fetchpriority="high"></div>
+      </div>
     </section>
-
-
-    <!-- Products Section -->
-    <section id="products" class="products">
-        <div class="container">
-            <h2>Our Drone Fleet</h2>
-            <div class="products-grid">
-                <div class="product-card">
-                    <div class="product-image">
-                        <i class="fas fa-helicopter"></i>
-                    </div>
-                    <h3>Professional Quadcopter</h3>
-                    <p>High-end quadcopter with 4K camera, GPS navigation, and 30-minute flight time.</p>
-                    <ul class="product-features">
-                        <li>4K Ultra HD Camera</li>
-                        <li>30-minute flight time</li>
-                        <li>GPS & obstacle avoidance</li>
-                        <li>Professional gimbal</li>
-                    </ul>
-                </div>
-                <div class="product-card">
-                    <div class="product-image">
-                        <i class="fas fa-plane"></i>
-                    </div>
-                    <h3>Fixed-Wing Surveyor</h3>
-                    <p>Long-range fixed-wing drone perfect for large-scale mapping and surveying projects.</p>
-                    <ul class="product-features">
-                        <li>90-minute flight time</li>
-                        <li>20km range</li>
-                        <li>High-resolution mapping</li>
-                        <li>Weather resistant</li>
-                    </ul>
-                </div>
-                <div class="product-card">
-                    <div class="product-image">
-                        <i class="fas fa-eye"></i>
-                    </div>
-                    <h3>Inspection Specialist</h3>
-                    <p>Compact drone designed for detailed inspections in confined spaces and industrial environments.</p>
-                    <ul class="product-features">
-                        <li>Thermal imaging</li>
-                        <li>Zoom camera</li>
-                        <li>Collision avoidance</li>
-                        <li>Compact design</li>
-                    </ul>
-                </div>
-            </div>
+    <section class="capabilities light" id="capabilities" aria-labelledby="cap-title">
+      <span id="products" class="anchor"></span><span id="engineering" class="anchor"></span>
+      <div class="wrap">
+        <p class="eyebrow"><span class="keyline"></span> Capabilities</p>
+        <div class="section-heading">
+          <h2 id="cap-title">Where AI can help.</h2>
+          <p>Start with a familiar business problem. See how the technology and the controls fit together.</p>
         </div>
+        <div class="explorer">
+          <div class="choices" aria-label="Capabilities">
+            <a href="#knowledge" data-cap="knowledge">Microsoft Copilot</a>
+            <a href="#automation" data-cap="automation">Workflow automation</a>
+            <a href="#models" data-cap="models">Frontier models</a>
+          </div>
+          <article class="cap-panel" id="knowledge">
+            <div class="panel-copy"><h3>Find the answer in your own documents.</h3><p>Help staff use Microsoft 365 Copilot in their daily work. Build focused agents in Copilot Studio that answer from approved material and point people back to the source.</p><a class="underlink" href="contact.html?interest=knowledge">Discuss Microsoft Copilot</a></div>
+            <div class="example"><p class="example-label">Example workflow</p><p class="question">“Who signs off a supplier exception?”</p><div class="example-row"><b>Source</b><span>Procurement policy and approval matrix</span></div><div class="example-row"><b>Result</b><span>The approval owner and the relevant policy clause</span></div></div>
+          </article>
+          <article class="cap-panel" id="automation">
+            <div class="panel-copy"><h3>Give routine requests a head start.</h3><p>Use Power Automate and Azure to connect intake, validation and review. An agent can prepare the next step while your team retains approval over business decisions.</p><a class="underlink" href="contact.html?interest=automation">Discuss workflow automation</a></div>
+            <div class="example"><p class="example-label">Example workflow</p><p class="question">“Is this supplier request ready for review?”</p><div class="example-row"><b>Source</b><span>Request email and onboarding checklist</span></div><div class="example-row"><b>Result</b><span>A draft review brief with missing details flagged</span></div></div>
+          </article>
+          <article class="cap-panel" id="models">
+            <div class="panel-copy"><h3>Choose the model for the job.</h3><p>Compare Claude and other frontier models on examples from your business. We test answer quality, cost and data handling before choosing where a model belongs.</p><a class="underlink" href="contact.html?interest=models">Discuss model selection</a></div>
+            <div class="example"><p class="example-label">Example workflow</p><p class="question">“Which model drafts the clearest tender summary?”</p><div class="example-row"><b>Source</b><span>An approved sample of tenders and a scoring guide</span></div><div class="example-row"><b>Result</b><span>A side-by-side review of accuracy, omissions and cost</span></div></div>
+          </article>
+        </div>
+      </div>
     </section>
-
-    <!-- Engineering Section -->
-    <section id="engineering" class="services">
-        <div class="container">
-            <h2>Engineering Excellence</h2>
-            <p class="section-subtitle">Building specialized capabilities that push the boundaries of drone technology</p>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-cogs"></i>
-                    </div>
-                    <h3>Custom Payload Integration</h3>
-                    <p>Engineering specialized sensor packages, cameras, and measurement equipment tailored to your specific mission requirements.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-microchip"></i>
-                    </div>
-                    <h3>Advanced Flight Systems</h3>
-                    <p>Developing autonomous flight algorithms, obstacle avoidance systems, and precision navigation for complex operational environments.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <h3>Ruggedized Platforms</h3>
-                    <p>Building weather-resistant and industrial-grade drone platforms capable of operating in extreme conditions and harsh environments.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-satellite-dish"></i>
-                    </div>
-                    <h3>Communication Systems</h3>
-                    <p>Implementing long-range communication links, real-time data transmission, and secure encrypted channels for mission-critical operations.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3>AI & Machine Learning</h3>
-                    <p>Integrating artificial intelligence for automated object detection, pattern recognition, and intelligent decision-making during flight operations.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-wrench"></i>
-                    </div>
-                    <h3>Rapid Prototyping</h3>
-                    <p>Fast-track development of custom drone solutions from concept to deployment, with iterative testing and refinement processes.</p>
-                </div>
-            </div>
-        </div>
+    <section class="governance" id="governance" aria-labelledby="gov-title">
+      <div class="wrap governance-layout">
+        <div><p class="eyebrow"><span class="keyline"></span> AI governance</p><h2 id="gov-title">Decide what AI<br><em>can do.</em></h2><p class="section-lead">A useful agent needs clear limits. We design those limits with your security, data and business owners before rollout.</p><a class="text-link" href="contact.html?interest=governance">Discuss safe AI adoption</a></div>
+        <dl class="controls">
+          <div><dt>What can it read?</dt><dd>Review existing permissions, approved sources and sensitive information. Map the relevant controls in Microsoft Entra and Purview, and check any external provider’s data terms.</dd></div>
+          <div><dt>When can it act?</dt><dd>Limit the systems an agent can update. Require a named person to approve sensitive actions, such as releasing a payment or sending a customer response.</dd></div>
+          <div><dt>Who is accountable?</dt><dd>Assign an owner, agree what needs to be logged and test difficult cases. Give the team a clear way to report a problem or pause the workflow.</dd></div>
+        </dl>
+      </div>
     </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-text">
-                    <h2>About DMN Fusion</h2>
-                    <p>With over 10 years of experience in aerial technology, DMN Fusion is a leading provider of professional drone services and solutions. Our team of certified pilots and engineers delivers cutting-edge aerial solutions for various industries.</p>
-                    <div class="stats">
-                        <div class="stat">
-                            <h3>500+</h3>
-                            <p>Projects Completed</p>
-                        </div>
-                        <div class="stat">
-                            <h3>50+</h3>
-                            <p>Certified Pilots</p>
-                        </div>
-                        <div class="stat">
-                            <h3>10+</h3>
-                            <p>Years Experience</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-users"></i>
-                        <p>Our Expert Team</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="approach" id="approach" aria-labelledby="approach-title">
+      <span id="about" class="anchor"></span>
+      <div class="wrap approach-layout">
+        <div><p class="eyebrow"><span class="keyline"></span> Our approach</p><h2 id="approach-title">Start with<br>the work.</h2><p class="section-lead">Bring us a task your team repeats. We’ll work through what AI can do, where it needs oversight and how to judge the result.</p></div>
+        <dl class="steps">
+          <div><dt>Choose the task</dt><dd>Walk through a real example with the people doing the work. Agree on the outcome and what a mistake would cost.</dd></div>
+          <div><dt>Test it on your data</dt><dd>Build a small pilot with representative examples. Compare the output with your current process, including the difficult cases.</dd></div>
+          <div><dt>Put people in control</dt><dd>Set access rules, define when a person reviews the output and measure quality as the workflow goes into use.</dd></div>
+        </dl>
+      </div>
     </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <div class="footer-logo">
-                        <img src="NewLogoIcon.png" alt="DMN Fusion Logo" width="24" height="24" style="vertical-align:middle;">
-                        <span>DMN Fusion</span>
-                    </div>
-                    <p>Professional drone solutions for the modern world.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-linkedin"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h3>Company</h3>
-                    <ul>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#products">Our Fleet</a></li>
-                        <li><a href="#engineering">Engineering</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                        <li><a href="#">Careers</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Contact Info</h3>
-                    <div class="contact-info">
-                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
-                        <p><i class="fas fa-envelope"></i> info@dmnfusion.com</p>
-                        <p><i class="fas fa-map-marker-alt"></i> 123 Aviation Blvd, Sky City, SC 12345</p>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 DMN Fusion. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+    <section class="closing"><div class="wrap closing-wrap"><div><p class="eyebrow"><span class="keyline"></span> Work with us</p><h2>What slows your team down?</h2></div><a class="button dark" href="contact.html">Start a conversation</a></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-wrap"><a class="brand" href="#home"><img src="NewLogoIcon.png" width="32" height="32" alt=""><span>DMN <em>Fusion</em></span></a><a href="mailto:info@dmnfusion.com">info@dmnfusion.com</a></div></footer>
 </body>
 </html>
